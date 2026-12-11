@@ -370,7 +370,7 @@ if __name__ == "__main__":
     reconcile_long_running_jobs()
 
     # Step 3: Discover newly failed jobs
-    failures = discover_new_failures()
+    failures = discover_new_failure()
 
     print(
         f"New failed parent runs discovered: {failures.count()}"
